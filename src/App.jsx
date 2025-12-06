@@ -1,9 +1,16 @@
 import React from 'react';
-import './index.css';
+import { ReactFlowProvider } from 'reactflow';
+import { WorkflowProvider } from './context/WorkflowContext';
 import Layout from './components/Layout/Layout';
+import './index.css';
+
 function App() {
   return (
-    <div>Hii sai </div>
+    <ReactFlowProvider>
+      <WorkflowProvider>
+        <Layout />
+      </WorkflowProvider>
+    </ReactFlowProvider>
   );
 }
 
